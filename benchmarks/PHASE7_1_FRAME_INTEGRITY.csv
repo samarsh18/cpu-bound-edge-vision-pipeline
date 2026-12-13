@@ -1,0 +1,9 @@
+video_name,source_resolution,output_resolution,core_frames_decoded,core_frames_processed,core_dropped_frames,record_frames_decoded,record_frames_processed,record_frames_submitted,record_frames_written,record_verified_output_frames,record_dropped_frames,decode_queue_wait_ms,decode_backpressure_waits,encode_backpressure_waits,output_size_mb,integrity_status,output_video
+video1.mp4,2160x3840,360x640,1477,1477,0,1477,1477,1477,1477,1477,0,0.051,1467,0,21.07,PASS,output/phase7_1_optimized/video1_phase7_1_int8.mp4
+video2.mp4,1080x1920,360x640,1499,1499,0,1499,1499,1499,1499,1499,0,0.024,1490,0,46.57,PASS,output/phase7_1_optimized/video2_phase7_1_int8.mp4
+video3.mp4,3840x2160,640x360,818,818,0,818,818,818,818,818,0,0.09,804,0,16.42,PASS,output/phase7_1_optimized/video3_phase7_1_int8.mp4
+video4.mp4,1080x1920,360x640,1076,1076,0,1076,1076,1076,1076,1076,0,0.027,1067,0,27.14,PASS,output/phase7_1_optimized/video4_phase7_1_int8.mp4
+video5.mp4,3840x2160,640x360,714,714,0,714,714,714,714,714,0,0.091,701,0,15.16,PASS,output/phase7_1_optimized/video5_phase7_1_int8.mp4
+video6.mp4,2160x3840,360x640,907,907,0,907,907,907,907,907,0,0.185,872,0,12.03,PASS,output/phase7_1_optimized/video6_phase7_1_int8.mp4
+video7.mp4,3840x2160,640x360,618,618,0,618,618,618,618,618,0,0.162,607,0,21.34,PASS,output/phase7_1_optimized/video7_phase7_1_int8.mp4
+video8.mp4,1080x1920,360x640,516,516,0,516,516,516,516,516,0,0.078,507,0,7.98,PASS,output/phase7_1_optimized/video8_phase7_1_int8.mp4

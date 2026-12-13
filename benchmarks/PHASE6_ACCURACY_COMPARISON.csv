@@ -1,0 +1,17 @@
+model,variant_desc,precision_mode,split,images,instances,size_bytes,size_mb,load_ms_3trial_mean,precision,recall,map50,map50_95,quant_loss_map50_vs_own_fp32,quant_loss_map50_95_vs_own_fp32,delta_map50_vs_orig_fp32_onnx,delta_map50_95_vs_orig_fp32_onnx,cpu_eval001_ms,cpu_eval001_fps,cpu_op035_ms,cpu_op035_fps
+yolo26n.pt,Original PyTorch (.pt),PT_Ref,val,160,1298,5544453,5.288,,0.8082,0.5072,0.5999,0.3942,0.0,0.0,0.0006,-0.0007,,,,
+yolo26n_orig_fp32.onnx,Original FP32 ONNX (Ultralytics q=32),FP32,val,160,1298,9930306,9.47,1257.9,0.8074,0.5055,0.5993,0.3949,0.0,0.0,0.0,0.0,52.01,19.23,49.59,20.17
+yolo26n_orig_int8.onnx,Original INT8 QDQ ONNX (Ultralytics q=8),INT8_QDQ,val,160,1298,2949088,2.812,482.7,0.7603,0.5158,0.5724,0.3576,-0.0269,-0.0373,-0.0269,-0.0373,65.16,15.35,68.63,14.57
+yolo26n_orig_int8_qop.onnx,Original INT8 QOperator ONNX (U8S8 PC),INT8_QOp,val,160,1298,2869955,2.737,351.0,0.7645,0.5028,0.5777,0.3795,-0.0216,-0.0154,-0.0216,-0.0154,62.43,16.02,51.27,19.5
+yolo26n_phase5_1_best.pt,Fine-Tuned 5.1 PyTorch (.pt),PT_Ref,val,160,1298,5475635,5.222,,0.7521,0.5468,0.6174,0.4037,0.0,0.0,0.0181,0.0088,,,,
+yolo26n_phase5_1_fp32.onnx,Fine-Tuned 5.1 FP32 ONNX (Ultralytics q=32),FP32,val,160,1298,9855256,9.399,214.4,0.7506,0.5457,0.623,0.4026,0.0,0.0,0.0237,0.0077,47.71,20.96,46.82,21.36
+yolo26n_phase5_1_int8.onnx,Fine-Tuned 5.1 INT8 QDQ ONNX (Ultralytics q=8),INT8_QDQ,val,160,1298,2928773,2.793,508.9,0.7127,0.5231,0.5865,0.3521,-0.0365,-0.0505,-0.0128,-0.0428,90.19,11.09,86.07,11.62
+yolo26n_phase5_1_int8_qop.onnx,Fine-Tuned 5.1 INT8 QOperator ONNX (U8S8 PC),INT8_QOp,val,160,1298,2848484,2.717,334.2,0.7496,0.5283,0.6087,0.3889,-0.0143,-0.0137,0.0094,-0.006,32.81,30.48,33.29,30.04
+yolo26n.pt,Original PyTorch (.pt),PT_Ref,test,160,1363,5544453,5.288,,0.7528,0.5295,0.5757,0.378,0.0,0.0,-0.0035,-0.0036,,,,
+yolo26n_orig_fp32.onnx,Original FP32 ONNX (Ultralytics q=32),FP32,test,160,1363,9930306,9.47,1257.9,0.7663,0.5218,0.5792,0.3816,0.0,0.0,0.0,0.0,59.21,16.89,53.77,18.6
+yolo26n_orig_int8.onnx,Original INT8 QDQ ONNX (Ultralytics q=8),INT8_QDQ,test,160,1363,2949088,2.812,482.7,0.7342,0.4953,0.5471,0.3436,-0.0321,-0.038,-0.0321,-0.038,72.58,13.78,118.57,8.43
+yolo26n_orig_int8_qop.onnx,Original INT8 QOperator ONNX (U8S8 PC),INT8_QOp,test,160,1363,2869955,2.737,351.0,0.7433,0.4986,0.5519,0.3559,-0.0273,-0.0257,-0.0273,-0.0257,47.97,20.84,54.79,18.25
+yolo26n_phase5_1_best.pt,Fine-Tuned 5.1 PyTorch (.pt),PT_Ref,test,160,1363,5475635,5.222,,0.7593,0.5425,0.6146,0.3988,0.0,0.0,0.0354,0.0172,,,,
+yolo26n_phase5_1_fp32.onnx,Fine-Tuned 5.1 FP32 ONNX (Ultralytics q=32),FP32,test,160,1363,9855256,9.399,214.4,0.7472,0.5657,0.6235,0.4063,0.0,0.0,0.0443,0.0247,51.45,19.44,42.74,23.4
+yolo26n_phase5_1_int8.onnx,Fine-Tuned 5.1 INT8 QDQ ONNX (Ultralytics q=8),INT8_QDQ,test,160,1363,2928773,2.793,508.9,0.703,0.5341,0.582,0.3479,-0.0415,-0.0584,0.0028,-0.0337,88.64,11.28,69.85,14.32
+yolo26n_phase5_1_int8_qop.onnx,Fine-Tuned 5.1 INT8 QOperator ONNX (U8S8 PC),INT8_QOp,test,160,1363,2848484,2.717,334.2,0.7615,0.5301,0.604,0.3853,-0.0195,-0.021,0.0248,0.0037,44.59,22.43,42.23,23.68

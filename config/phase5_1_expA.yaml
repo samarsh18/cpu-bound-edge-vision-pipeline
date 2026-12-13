@@ -1,0 +1,41 @@
+# Phase 5.1 Experiment A: Controlled Standard 4-Class Fine-Tuning
+# Backbone Conv/C3k2/SPPF frozen (freeze=10), conservative LR (lr0=0.0002), controlled augmentation
+
+model: models/yolo26n.pt
+data: dataset_phase5_1/data.yaml
+
+epochs: 30
+patience: 8
+batch: 8
+imgsz: 640
+device: 0
+workers: 4
+amp: true
+seed: 42
+deterministic: true
+
+optimizer: AdamW
+lr0: 0.0002
+lrf: 0.05
+momentum: 0.937
+weight_decay: 0.0005
+warmup_epochs: 2.0
+cos_lr: true
+freeze: 10
+
+hsv_h: 0.01
+hsv_s: 0.3
+hsv_v: 0.3
+degrees: 0.0
+translate: 0.05
+scale: 0.25
+fliplr: 0.5
+mosaic: 0.4
+close_mosaic: 8
+
+project: runs/phase5_1_finetune
+name: expA_nc4_freeze10_lr2e4
+save: true
+save_period: 5
+val: true
+plots: true

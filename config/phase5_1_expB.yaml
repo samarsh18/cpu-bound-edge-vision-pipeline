@@ -1,0 +1,43 @@
+# Phase 5.1 Experiment B: Preserved-Head Fine-Tuning + Clean 4-Class Head Slice
+# Preserves all 708/708 pretrained parameters (including Detect.cv3 & one2one_cv3 at c3=80),
+# freezes full backbone (freeze=11: Conv..C2PSA), lower LR (lr0=0.00015), then slices [0,2,3,7] -> 4 classes
+
+model: models/yolo26n.pt
+data: dataset_phase5_1_coco80/data.yaml
+slice_head_to_4cls: true
+
+epochs: 20
+patience: 6
+batch: 8
+imgsz: 640
+device: 0
+workers: 4
+amp: true
+seed: 42
+deterministic: true
+
+optimizer: AdamW
+lr0: 0.00015
+lrf: 0.05
+momentum: 0.937
+weight_decay: 0.0005
+warmup_epochs: 2.0
+cos_lr: true
+freeze: 11
+
+hsv_h: 0.01
+hsv_s: 0.3
+hsv_v: 0.3
+degrees: 0.0
+translate: 0.05
+scale: 0.25
+fliplr: 0.5
+mosaic: 0.3
+close_mosaic: 5
+
+project: runs/phase5_1_finetune
+name: expB_headpreserved_freeze11_lr15e5
+save: true
+save_period: 5
+val: true
+plots: true

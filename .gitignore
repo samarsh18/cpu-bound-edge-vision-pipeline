@@ -1,0 +1,38 @@
+# Python caches & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Secrets & environment config
+.env
+.env.*
+*.pem
+*.key
+
+# Large model checkpoints & exported binaries (excluded from Git)
+models/*.pt
+models/*.pth
+models/*.onnx
+models/**/*.pt
+models/**/*.onnx
+!models/.gitkeep
+
+# Raw video streams, datasets & generated outputs
+video/*.mp4
+video/*.avi
+video/*.mov
+dataset*/
+runs/
+output/
+*.mp4
+*.avi
+
+# OS / IDE / logs
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

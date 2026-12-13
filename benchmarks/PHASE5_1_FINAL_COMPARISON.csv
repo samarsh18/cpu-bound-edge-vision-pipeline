@@ -1,0 +1,24 @@
+section,model,split_or_video,images_or_frames,instances_or_obs,precision,recall,map50,map50_95,delta_map50_vs_orig,delta_map50_95_vs_orig,core_infer_ms,core_infer_fps,decode_plus_infer_ms,decode_plus_infer_fps,cpu_op035_ms,cpu_op035_fps,unique_tracks,class_flips,duplicate_iou_pairs,coasted_ghost_boxes,cm_conf025_tp,cm_conf025_fp_bg,cm_conf025_fn_bg,cm_conf025_interclass_err,notes
+dataset_accuracy,yolo26n.pt,val,160,1298,0.8082,0.5072,0.5999,0.3942,0.0,0.0,35.19,28.42,,,32.71,30.57,,,,,693,136,563,42,COCO 80-cls pretrained baseline
+dataset_accuracy,yolo26n_phase5_best.pt,val,160,1298,0.6826,0.5216,0.5667,0.3552,-0.0332,-0.039,31.81,31.43,,,31.43,31.82,,,,,738,356,509,51,Phase 5 full-finetune nc=4 (regressed)
+dataset_accuracy,yolo26n_phase5_1_best.pt,val,160,1298,0.7521,0.5468,0.6174,0.4037,0.0175,0.0095,33.07,30.24,,,32.95,30.34,,,,,754,218,492,52,Phase 5.1 ExpB sliced 4-cls checkpoint
+dataset_accuracy,expB_best.pt,val,160,1298,0.7624,0.5414,0.6134,0.4016,0.0135,0.0074,34.13,29.3,,,32.91,30.39,,,,,753,216,493,52,Phase 5.1 ExpB raw 80-cls best.pt (COCO-mapped)
+dataset_accuracy,yolo26n.pt,test,160,1363,0.7528,0.5295,0.5757,0.378,0.0,0.0,32.47,30.8,,,30.75,32.52,,,,,700,125,628,35,COCO 80-cls pretrained baseline
+dataset_accuracy,yolo26n_phase5_best.pt,test,160,1363,0.6896,0.4966,0.5452,0.329,-0.0305,-0.049,30.71,32.56,,,32.07,31.18,,,,,793,390,515,55,Phase 5 full-finetune nc=4 (regressed)
+dataset_accuracy,yolo26n_phase5_1_best.pt,test,160,1363,0.7593,0.5425,0.6146,0.3988,0.0389,0.0208,33.85,29.54,,,36.44,27.44,,,,,777,223,543,43,Phase 5.1 ExpB sliced 4-cls checkpoint
+dataset_accuracy,expB_best.pt,test,160,1363,0.763,0.5369,0.609,0.3951,0.0333,0.0171,30.07,33.26,,,31.09,32.16,,,,,776,221,544,43,Phase 5.1 ExpB raw 80-cls best.pt (COCO-mapped)
+cpu_video_pipeline,yolo26n.pt,video2.mp4,1499,3604,,,,,,,32.51,30.76,36.66,27.28,,,78,30,87,42,,,,,"1080x1920 conf=0.35 Phase3.1 tracker (sys_cpu=76.7%, peak_ram=866.4MB)"
+cpu_video_pipeline,yolo26n.pt,video5.mp4,714,2826,,,,,,,33.72,29.65,47.97,20.85,,,37,12,1,26,,,,,"3840x2160 conf=0.35 Phase3.1 tracker (sys_cpu=82.0%, peak_ram=1139.8MB)"
+cpu_video_pipeline,yolo26n.pt,video7.mp4,618,13193,,,,,,,36.74,27.22,52.09,19.2,,,82,0,81,21,,,,,"3840x2160 conf=0.35 Phase3.1 tracker (sys_cpu=80.6%, peak_ram=1143.7MB)"
+cpu_video_pipeline,yolo26n.pt,video8.mp4,516,3995,,,,,,,32.81,30.48,36.99,27.04,,,26,1,26,0,,,,,"1080x1920 conf=0.35 Phase3.1 tracker (sys_cpu=77.0%, peak_ram=848.4MB)"
+cpu_video_pipeline,yolo26n.pt,AGGREGATE_4_VIDEOS,3347,23618,,,,,,,33.6,29.77,41.97,23.83,,,223,43,195,89,,,,,Frame-weighted mean latencies/FPS across 4 videos (3347 frames)
+cpu_video_pipeline,yolo26n_phase5_best.pt,video2.mp4,1499,9349,,,,,,,31.96,31.29,36.1,27.7,,,308,257,301,264,,,,,"1080x1920 conf=0.35 Phase3.1 tracker (sys_cpu=76.1%, peak_ram=865.5MB)"
+cpu_video_pipeline,yolo26n_phase5_best.pt,video5.mp4,714,3358,,,,,,,32.91,30.39,45.88,21.8,,,75,36,91,32,,,,,"3840x2160 conf=0.35 Phase3.1 tracker (sys_cpu=82.0%, peak_ram=1163.7MB)"
+cpu_video_pipeline,yolo26n_phase5_best.pt,video7.mp4,618,15264,,,,,,,35.83,27.91,49.02,20.4,,,192,0,582,73,,,,,"3840x2160 conf=0.35 Phase3.1 tracker (sys_cpu=80.0%, peak_ram=1168.8MB)"
+cpu_video_pipeline,yolo26n_phase5_best.pt,video8.mp4,516,4246,,,,,,,31.45,31.79,35.5,28.17,,,41,16,35,5,,,,,"1080x1920 conf=0.35 Phase3.1 tracker (sys_cpu=76.9%, peak_ram=871.5MB)"
+cpu_video_pipeline,yolo26n_phase5_best.pt,AGGREGATE_4_VIDEOS,3347,32217,,,,,,,32.8,30.49,40.48,24.7,,,616,309,1009,374,,,,,Frame-weighted mean latencies/FPS across 4 videos (3347 frames)
+cpu_video_pipeline,yolo26n_phase5_1_best.pt,video2.mp4,1499,4631,,,,,,,34.48,29.0,38.98,25.65,,,123,50,308,81,,,,,"1080x1920 conf=0.35 Phase3.1 tracker (sys_cpu=80.2%, peak_ram=860.7MB)"
+cpu_video_pipeline,yolo26n_phase5_1_best.pt,video5.mp4,714,3080,,,,,,,35.48,28.18,52.1,19.19,,,43,13,6,25,,,,,"3840x2160 conf=0.35 Phase3.1 tracker (sys_cpu=86.3%, peak_ram=1159.6MB)"
+cpu_video_pipeline,yolo26n_phase5_1_best.pt,video7.mp4,618,13865,,,,,,,37.15,26.92,50.47,19.81,,,103,0,311,31,,,,,"3840x2160 conf=0.35 Phase3.1 tracker (sys_cpu=83.4%, peak_ram=1161.7MB)"
+cpu_video_pipeline,yolo26n_phase5_1_best.pt,video8.mp4,516,4192,,,,,,,32.71,30.57,36.92,27.08,,,31,3,40,1,,,,,"1080x1920 conf=0.35 Phase3.1 tracker (sys_cpu=76.1%, peak_ram=868.1MB)"
+cpu_video_pipeline,yolo26n_phase5_1_best.pt,AGGREGATE_4_VIDEOS,3347,25768,,,,,,,34.91,28.64,43.58,22.94,,,300,66,665,138,,,,,Frame-weighted mean latencies/FPS across 4 videos (3347 frames)

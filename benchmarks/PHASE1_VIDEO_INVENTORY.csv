@@ -1,0 +1,9 @@
+filename,file_size_bytes,file_size_mb,duration_s,resolution,fps,total_frames,scene_type,objects_visibly_present,cpu_640_avg_ms,cpu_640_fps,sampled_5f_detections
+video1.mp4,273981323,261.29,59.08,2160x3840,25.00,1477,"Motorcycle POV (foggy/hazy rural highway, vertical 4K)","person, car, motorcycle, truck (plus ego handlebar/speedometer)",42.06,23.77,"person:4, car:5, motorcycle:5, truck:4"
+video2.mp4,43415798,41.40,59.96,1080x1920,25.00,1499,"Motorcycle POV (clear urban/suburban road, vertical 1080p)","person, car, motorcycle (plus ego handlebar/mirrors/tank)",28.45,35.15,"person:2, car:2, motorcycle:2"
+video3.mp4,106527264,101.59,34.08,3840x2160,24.00,818,"Car dashcam / hood-cam (clear multi-lane highway, 4K)","car, truck (plus ego hood false-positive)",41.02,24.38,"car:14, truck:1"
+video4.mp4,24780240,23.63,35.87,1080x1920,30.00,1076,"Elevated urban intersection CCTV (overpass, vertical 1080p)","person, car, motorcycle, truck (MPV misclassified)",28.34,35.29,"person:5, car:33, motorcycle:6, truck:3"
+video5.mp4,94310806,89.94,29.75,3840x2160,24.00,714,"Car dashcam (clear multi-lane highway, 4K)","car, truck",45.68,21.89,"car:16, truck:2"
+video6.mp4,369380661,352.27,30.26,2160x3840,29.97,907,"Elevated highway CCTV (overcast dual carriageway, vertical 4K)","car, truck (semi/tanker missed in mid-frame at 640)",35.69,28.02,"car:22"
+video7.mp4,38636545,36.85,12.36,3840x2160,50.00,618,"Elevated pedestrian plaza / tram-track square (4K)","person",30.60,32.68,"person:103"
+video8.mp4,15565491,14.84,20.64,1080x1920,25.00,516,"Elevated pedestrian square / street corner (vertical 1080p)","person, car, truck",29.70,33.67,"person:37, car:1, truck:1"

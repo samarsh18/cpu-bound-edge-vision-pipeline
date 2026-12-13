@@ -1,0 +1,46 @@
+# Phase 4 Transfer Learning Configuration for YOLO26n
+# Hardware Target: NVIDIA GeForce RTX 2050 (4.0 GB VRAM), 15.23 GB System RAM
+# Deployment Target: CPU-Only Edge Pipeline (imgsz=640)
+
+model: models/yolo26n.pt        # Pretrained checkpoint (never overwritten)
+data: dataset_phase4/data.yaml    # 4-class verified dataset (person, car, motorcycle, truck)
+
+# Training Hyperparameters
+epochs: 40
+patience: 10                      # Early stopping patience (val mAP plateau)
+batch: 8                          # Conservative for 4.0 GB VRAM at imgsz=640 with AMP
+imgsz: 640
+device: 0                         # CUDA RTX 2050 for training (evaluation/deploy remain CPU-only)
+workers: 4                        # Safe for Windows + 15.2 GB RAM
+amp: true                         # Automatic Mixed Precision (FP16) reduces VRAM on RTX 2050
+seed: 42
+deterministic: true
+
+# Optimizer & LR Schedule (Transfer Learning)
+optimizer: AdamW
+lr0: 0.001                        # Conservative initial LR for fine-tuning pretrained backbone
+lrf: 0.01                         # Cosine final LR fraction (0.001 * 0.01 = 1e-5)
+momentum: 0.937
+weight_decay: 0.0005
+warmup_epochs: 3.0
+cos_lr: true
+freeze: 0                         # Fine-tune full network (lightweight nano architecture)
+
+# Augmentations (Road & CCTV Robustness)
+hsv_h: 0.015
+hsv_s: 0.5
+hsv_v: 0.4
+degrees: 0.0                      # Keep horizon upright for road/CCTV geometry
+translate: 0.1
+scale: 0.4
+fliplr: 0.5
+mosaic: 0.8
+close_mosaic: 8                   # Disable mosaic for last 8 epochs for clean bbox refinement
+
+# Checkpointing & Outputs
+project: runs/phase4_finetune
+name: yolo26n_road_4cls
+save: true
+save_period: 5
+val: true
+plots: true
