@@ -5,6 +5,10 @@ Real-time CPU-only multi-class road object detection (`person`, `car`, `motorcyc
 > **Academic Submission & Scope Disclaimer:** This project is an academic engineering project submission (not published, peer-reviewed, or certified by IEEE). All CPU performance benchmarks were measured on **prerecorded MP4 videos** on an **x86-64 laptop CPU (`AMD Ryzen 5 8645HS`)**; no validation on embedded ARM boards or live hardware camera sensors is claimed.
 >
 > **Public GitHub Repository:** https://github.com/samarsh18/cpu-bound-edge-vision-pipeline
+>
+> **Project Documentation:**
+> - **2-Page Project Overview:** [`docs/IEEE_Project_Overview.docx`](docs/IEEE_Project_Overview.docx)
+> - **30-Page Comprehensive Technical Report:** [`docs/FINAL_COMPREHENSIVE_TECHNICAL_REPORT.docx`](docs/FINAL_COMPREHENSIVE_TECHNICAL_REPORT.docx)
 
 ---
 
@@ -159,7 +163,7 @@ cpu-bound-edge-vision-pipeline/
 ├── architecture/                   # System architecture & pipeline flowcharts (PNG)
 ├── benchmarks/                     # Consolidated Phase 1-7.1 CSV benchmark tables & charts
 ├── config/                         # Fine-tuning YAML hyperparameters (Phases 4 & 5.1)
-├── docs/                           # 2-page IEEE_Project_Overview.docx, architecture, summary, guide & references
+├── docs/                           # IEEE_Project_Overview.docx (2 pp.), FINAL_COMPREHENSIVE_TECHNICAL_REPORT.docx (30 pp.), architecture, summary, guide & references
 ├── sample_outputs/                 # Annotated output PNG frames & tracking comparisons
 ├── scripts/                        # Deployment, training, evaluation & dataset prep CLIs
 ├── src/
