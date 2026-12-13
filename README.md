@@ -2,6 +2,7 @@
 
 Real-time CPU-only multi-class road object detection (`person`, `car`, `motorcycle`, `truck`), ByteTrack multi-object tracking, velocity-adaptive temporal smoothing, and zero-drop asynchronous annotated MP4 recording built around fine-tuned, INT8-quantized `YOLO26n` on `ONNX Runtime CPUExecutionProvider`.
 
+> **Student Details:** **Samar Sharma** | **Registration Number:** `25CBCE0568` | **Department:** CSE (Core Scope)  
 > **Academic Submission & Scope Disclaimer:** This project is an academic engineering project submission (not published, peer-reviewed, or certified by IEEE). All CPU performance benchmarks were measured on **prerecorded MP4 videos** on an **x86-64 laptop CPU (`AMD Ryzen 5 8645HS`)**; no validation on embedded ARM boards or live hardware camera sensors is claimed.
 >
 > **Public GitHub Repository:** https://github.com/samarsh18/cpu-bound-edge-vision-pipeline

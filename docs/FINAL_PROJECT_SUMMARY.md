@@ -1,5 +1,8 @@
 # Final Project Summary — CPU-Bound Edge Vision Pipeline
 
+**Student Name:** Samar Sharma  
+**Registration Number:** `25CBCE0568`  
+**Department:** CSE (Core Scope)  
 **Project:** CPU-Bound Edge Vision Pipeline (`Smart Rider`)  
 **Status:** Academic Technical Project Submission *(Not published, peer-reviewed, or certified by IEEE)*  
 **Evaluation Platform:** Prerecorded MP4 CPU-only benchmarks on AMD Ryzen 5 8645HS (`6` cores / `12` threads, `15.23 GB` RAM, `ONNX Runtime CPUExecutionProvider`)  
