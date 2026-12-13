@@ -4,7 +4,7 @@ Real-time CPU-only multi-class road object detection (`person`, `car`, `motorcyc
 
 > **Academic Submission & Scope Disclaimer:** This project is an academic engineering project submission (not published, peer-reviewed, or certified by IEEE). All CPU performance benchmarks were measured on **prerecorded MP4 videos** on an **x86-64 laptop CPU (`AMD Ryzen 5 8645HS`)**; no validation on embedded ARM boards or live hardware camera sensors is claimed.
 >
-> **Repository Status:** `[Pending GitHub Publication — Official Public URL to be inserted upon creation & push]`
+> **Public GitHub Repository:** https://github.com/samarsh18/cpu-bound-edge-vision-pipeline
 
 ---
 
