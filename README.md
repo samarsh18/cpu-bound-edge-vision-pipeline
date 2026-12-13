@@ -134,6 +134,26 @@ Benchmarked on **AMD Ryzen 5 8645HS** (`CPUExecutionProvider`, prerecorded MP4s,
 
 ---
 
+## Video Demonstrations
+
+Continuous unmodified demonstration clips extracted from the final Phase 7.1 CPU-only outputs using our **`YOLO26n Phase 5.1 INT8 QOperator ONNX` (`yolo26n_phase5_1_int8_qop.onnx`, `2.717 MiB`)** detector paired with **`ByteTrack`** (`track_conf=0.10`) and **`TemporalTrackSmoother`** (velocity-adaptive EMA + confidence-weighted class hysteresis):
+
+| Clip | Scene & Focus | Source (`Timestamps`) | Resolution / FPS | Size | Watch / Download |
+|---|---|---|---:|---:|---|
+| **1. Vehicle Detection** | Highway dashcam multi-lane `car` & `truck` tracking (`CAR #1`, `#211`, pickup & box trucks) | `video5.mp4` (`00:00–00:28`) | `640x360` @ `24.00 FPS` | `7.16 MiB` | [vehicle_detection_demo.mp4](https://github.com/samarsh18/cpu-bound-edge-vision-pipeline/blob/main/demo_videos/vehicle_detection_demo.mp4) ([Raw](https://raw.githubusercontent.com/samarsh18/cpu-bound-edge-vision-pipeline/main/demo_videos/vehicle_detection_demo.mp4)) |
+| **2. Human Detection** | Elevated walkway multi-pedestrian `person` tracking across varying distances | `video8.mp4` (`00:00–00:20`) | `360x640` @ `25.00 FPS` | `3.31 MiB` | [human_detection_demo.mp4](https://github.com/samarsh18/cpu-bound-edge-vision-pipeline/blob/main/demo_videos/human_detection_demo.mp4) ([Raw](https://raw.githubusercontent.com/samarsh18/cpu-bound-edge-vision-pipeline/main/demo_videos/human_detection_demo.mp4)) |
+| **3. Mixed Traffic & Tracking** | Elevated dense intersection CCTV tracking all 4 classes (`person`, `car`, `motorcycle`, `truck`) | `video4.mp4` (`00:00–00:28`) | `360x640` @ `30.00 FPS` | `6.95 MiB` | [mixed_traffic_tracking_demo.mp4](https://github.com/samarsh18/cpu-bound-edge-vision-pipeline/blob/main/demo_videos/mixed_traffic_tracking_demo.mp4) ([Raw](https://raw.githubusercontent.com/samarsh18/cpu-bound-edge-vision-pipeline/main/demo_videos/mixed_traffic_tracking_demo.mp4)) |
+
+*Full clip metadata, timestamps, selection rationale, and known edge observations are documented in [`demo_videos/DEMO_README.md`](demo_videos/DEMO_README.md).*
+
+1. **Vehicle Detection Demo (`demo_videos/vehicle_detection_demo.mp4`):** Showcases clean multi-lane highway detection of sedans, SUVs, pickup trucks, and box trucks with long-horizon tracking IDs (`CAR #1`, `CAR #211`) and no ego-vehicle hood false positives (`video5.mp4`, `00:00–00:28`, `672` frames).
+
+2. **Human Detection Demo (`demo_videos/human_detection_demo.mp4`):** Demonstrates persistent multi-pedestrian localization and consistent ID assignment (`PERSON #1`, `#3`, `#9`, `#13`, `#33`) across near-to-far elevated distances without artificial frame filtering (`video8.mp4`, `00:00–00:20`, `500` frames).
+
+3. **Mixed Traffic & Tracking Demo (`demo_videos/mixed_traffic_tracking_demo.mp4`):** Demonstrates dense elevated urban intersection tracking simultaneously handling `car`, `motorcycle`, `person` (riders), and `truck`/van targets with temporal smoothing and `[R]` low-confidence recovery tags (`video4.mp4`, `00:00–00:28`, `840` frames).
+
+---
+
 ## 12. How to Install Dependencies & Run the Pipeline
 
 1. **Install Dependencies:**
@@ -164,6 +184,7 @@ cpu-bound-edge-vision-pipeline/
 ├── architecture/                   # System architecture & pipeline flowcharts (PNG)
 ├── benchmarks/                     # Consolidated Phase 1-7.1 CSV benchmark tables & charts
 ├── config/                         # Fine-tuning YAML hyperparameters (Phases 4 & 5.1)
+├── demo_videos/                    # H.264 Phase 7.1 INT8 demonstration clips & DEMO_README.md
 ├── docs/                           # IEEE_Project_Overview.docx (2 pp.), FINAL_COMPREHENSIVE_TECHNICAL_REPORT.docx (30 pp.), architecture, summary, guide & references
 ├── sample_outputs/                 # Annotated output PNG frames & tracking comparisons
 ├── scripts/                        # Deployment, training, evaluation & dataset prep CLIs
